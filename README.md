@@ -91,7 +91,7 @@ let greeting = client.hello(&symbol_short!("World"));
 - [Soroban Documentation](https://soroban.stellar.org/docs)
 - [Stellar Developer Docs](https://developers.stellar.org/)
 - [Soroban SDK](https://github.com/stellar/rs-soroban-sdk)
-- [Codigo Futura Program](https://www.buenadiabuilders.com/)
+- [Codigo Futura Program](https://github.com/BuenDia-Builders/codigofutura)
 
 
 
